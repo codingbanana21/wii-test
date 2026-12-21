@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Godot</name>
+  <coder>codingbanana21</coder>
+  <version>1.0.0</version>
+  <short_description>Made with Godot for Nintendo Wii</short_description>
+  <long_description></long_description>
+  <ahb_access/>
+</app>

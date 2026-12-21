@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cbecn0vc8epvt"]
+
+[ext_resource type="Texture2D" uid="uid://dbh5w376l26s1" path="res://codingbanana-v4-export.png" id="1_7s4qf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yqjtg"]
+size = Vector2(54, 58)
+
+[node name="Ball" type="RigidBody2D" unique_id=1954145955]
+position = Vector2(-193.00002, -352.00003)
+rotation = 0.93375117
+
+[node name="CodingbananaV4Export" type="Sprite2D" parent="." unique_id=1633014228]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_7s4qf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1718017567]
+shape = SubResource("RectangleShape2D_yqjtg")

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bxraltscomklq"]
+
+[ext_resource type="Script" uid="uid://iw2dcib5ofsy" path="res://scripts/player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://dbh5w376l26s1" path="res://codingbanana-v4-export.png" id="2_onrkg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i3pqv"]
+size = Vector2(124, 122)
+
+[node name="Player" type="CharacterBody2D" unique_id=1375948502]
+script = ExtResource("1_4flbx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=265880075]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_onrkg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1720314530]
+shape = SubResource("RectangleShape2D_i3pqv")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=92969984]
