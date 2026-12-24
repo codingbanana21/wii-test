@@ -16,10 +16,16 @@ position = Vector2(17, -156)
 shape = SubResource("WorldBoundaryShape2D_yqjtg")
 
 [node name="Ball" parent="." unique_id=1954145955 instance=ExtResource("2_yqjtg")]
-position = Vector2(-585, -667)
+position = Vector2(-249, -207)
+rotation = 0.720461
 
-[node name="Ball2" parent="." unique_id=328596201 instance=ExtResource("2_yqjtg")]
-position = Vector2(298, -552)
+[node name="Ball2" parent="." unique_id=950150996 instance=ExtResource("2_yqjtg")]
+position = Vector2(-109, -281)
+rotation = -0.37114024
 
-[node name="Ball3" parent="." unique_id=894059648 instance=ExtResource("2_yqjtg")]
-position = Vector2(-66.000015, -734)
+[node name="Ball3" parent="." unique_id=1054042089 instance=ExtResource("2_yqjtg")]
+position = Vector2(188, -266)
+rotation = 0.20968777
+
+[node name="Ball4" parent="." unique_id=1828560359 instance=ExtResource("2_yqjtg")]
+position = Vector2(285, -215)

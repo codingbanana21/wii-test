@@ -10,10 +10,10 @@ config_version=5
 
 [application]
 
-config/name="Wii-Test"
+config/name="wii-test"
 run/main_scene="uid://cvlbutv8d7lsk"
 config/features=PackedStringArray("4.9", "Forward Plus")
-config/icon="uid://dbh5w376l26s1"
+config/icon="uid://b0dhk2cgmbqxx"
 
 [display]
 
